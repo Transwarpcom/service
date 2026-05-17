@@ -2,6 +2,8 @@ package io.github.libxposed.service;
 import io.github.libxposed.service.IXposedScopeCallback;
 
 interface IXposedService {
+    const int LIB_API = 101;
+    /** @deprecated Use {@link #LIB_API} instead */
     const int API = 100;
 
     const int FRAMEWORK_PRIVILEGE_ROOT = 0;
